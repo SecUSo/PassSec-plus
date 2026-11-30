@@ -67,5 +67,13 @@
       "16": "skin/redirectActive.png"
     },
     "default_title": "__MSG_browserActionRedirectActive__"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "firefoxpasswordwarningextension@tu-darmstadt.de",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
   }
 }
