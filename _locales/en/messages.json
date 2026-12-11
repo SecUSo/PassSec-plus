@@ -612,5 +612,84 @@
   "inputDelayTextPassword": {
     "message": "The password entry has been disabled so that you can consider how to continue.",
     "description": "Tooltip summary"
+  },
+
+
+
+  "tutHeaderTitle": {
+    "message": "PassSec+"
+  },
+
+  "tutWelcomeTitle": {
+    "message": "Tutorial [1/?]: Preliminary information"
+  },
+  "tutWelcomeText": {
+    "message": "abcdef\n123456\nzyx"
+  },
+
+  "tutTooltipTitle": {
+    "message": "Tutorial [2/?]: Dialog windows"
+  },
+  "tutTooltipText": {
+    "message": "abcdef\n123456\nzyx"
+  },
+
+  "tutGreenTitlePartOne": {
+    "message": "Tutorial [3/?]:"
+  },
+  "tutGreenTitlePartTwo": {
+    "message": "Low risk dialog window"
+  },
+  "tutGreenText": {
+    "message": "abcdef\n123456\nzyx"
+  },
+
+  "tutBlueTitlePartOne": {
+    "message": "Tutorial [4/?]:"
+  },
+  "tutBlueTitlePartTwo": {
+    "message": "Low risk dialog window"
+  },
+  "tutBlueText": {
+    "message": "abcdef\n123456\nzyx"
+  },
+
+  "tutGreyTitlePartOne": {
+    "message": "Tutorial [5/?]:"
+  },
+  "tutGreyTitlePartTwo": {
+    "message": "Unknown risk dialog window"
+  },
+  "tutGreyText": {
+    "message": "abcdef\n123456\nzyx"
+  },
+
+  "tutRedTitlePartOne": {
+    "message": "Tutorial [6/?]:"
+  },
+  "tutRedTitlePartTwo": {
+    "message": "High risk dialog window"
+  },
+  "tutRedText": {
+    "message": "abcdef\n123456\nzyx"
+  },
+
+  "tutSettingsTitle": {
+    "message": "Tutorial [7/7]: Settings"
+  },
+  "tutSettingsText": {
+    "message": "abcdef"
+  },
+  "tutSettingsOneTitle": {
+    "message": "Fields and Symbol"
+  },
+  "tutSettingsOneText": {
+    "message": "abcdef\n123456\nzyx"
+  },
+  "tutSettingsTwoTitle": {
+    "message": "Domains and Timer"
+  },
+  "tutSettingsTwoText": {
+    "message": "abcdef\n123456\nzyx"
   }
 }

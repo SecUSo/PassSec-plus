@@ -612,5 +612,84 @@
   "inputDelayTextPassword": {
     "message": "Das Passwortfeld wurde deaktiviert, damit Sie in Ruhe überlegen können, wie Sie fortfahren möchten.",
     "description": "Tooltip summary"
+  },
+
+
+
+  "tutHeaderTitle": {
+    "message": "PassSec+"
+  },
+
+  "tutWelcomeTitle": {
+    "message": "Tutorial [1/?]: Allgemeine Informationen"
+  },
+  "tutWelcomeText": {
+    "message": "abcdef\n123456\nzyx"
+  },
+
+  "tutTooltipTitle": {
+    "message": "Tutorial [2/?]: Dialogfenster"
+  },
+  "tutTooltipText": {
+    "message": "abcdef\n123456\nzyx"
+  },
+
+  "tutGreenTitlePartOne": {
+    "message": "Tutorial [3/?]:"
+  },
+  "tutGreenTitlePartTwo": {
+    "message": "Dialogfenster bei geringem Risiko"
+  },
+  "tutGreenText": {
+    "message": "abcdef\n123456\nzyx"
+  },
+
+  "tutBlueTitlePartOne": {
+    "message": "Tutorial [4/?]:"
+  },
+  "tutBlueTitlePartTwo": {
+    "message": "Dialogfenster bei geringem Risiko"
+  },
+  "tutBlueText": {
+    "message": "abcdef\n123456\nzyx"
+  },
+
+  "tutGreyTitlePartOne": {
+    "message": "Tutorial [5/?]:"
+  },
+  "tutGreyTitlePartTwo": {
+    "message": "Dialogfenster bei unbekanntem Risiko"
+  },
+  "tutGreyText": {
+    "message": "abcdef\n123456\nzyx"
+  },
+
+  "tutRedTitlePartOne": {
+    "message": "Tutorial [6/?]:"
+  },
+  "tutRedTitlePartTwo": {
+    "message": "Dialogfenster bei hohem Risiko"
+  },
+  "tutRedText": {
+    "message": "abcdef\n123456\nzyx"
+  },
+
+  "tutSettingsTitle": {
+    "message": "Tutorial [7/7]: Einstellungen"
+  },
+  "tutSettingsText": {
+    "message": "abcdef"
+  },
+  "tutSettingsOneTitle": {
+    "message": "Felder"
+  },
+  "tutSettingsOneText": {
+    "message": "abcdef\n123456\nzyx"
+  },
+  "tutSettingsTwoTitle": {
+    "message": "Symbol"
+  },
+  "tutSettingsTwoText": {
+    "message": "abcdef\n123456\nzyx"
   }
 }

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title data-i18n="tutHeaderTitle"></title>
+    <link rel="stylesheet" href="css/tutorial.css">
+    <script src="js/tutorial.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="headerWrapper">
+            <h1 data-i18n="tutHeaderTitle"></h1>
+            <img src="skin/logo64.png" alt="">
+        </div>
+    </header>
+
+    <main>
+        <section class="page" id="welcome">
+            <div class="card">
+                <h2 data-i18n="tutWelcomeTitle"></h2>
+                <p data-i18n="tutWelcomeText"></p>
+            </div>
+        </section>
+
+        <section class="page" id="tooltip">
+            <div class="card">
+                <h2 data-i18n="tutTooltipTitle"></h2>
+                <p data-i18n="tutTooltipText"></p>
+            </div>
+
+            <div class="card">
+                <div class="demo" data-case="grey"></div>
+            </div>
+        </section>
+
+        <section class="page" id="green">
+            <div class="card">
+                <h2><span data-i18n="tutGreenTitlePartOne"></span> <span class="green" data-i18n="tutGreenTitlePartTwo"></span></h2>
+                <p data-i18n="tutGreenText"></p>
+            </div>
+
+            <div class="card">
+                <div class="demo" data-case="green"></div>
+            </div>
+        </section>
+
+        <section class="page" id="blue">
+            <div class="card">
+                <h2><span data-i18n="tutBlueTitlePartOne"></span> <span class="blue" data-i18n="tutBlueTitlePartTwo"></span></h2>
+                <p data-i18n="tutBlueText"></p>
+            </div>
+
+            <div class="card">
+                <div class="demo" data-case="blue"></div>
+            </div>
+        </section>
+
+        <section class="page" id="grey">
+            <div class="card">
+                <h2><span data-i18n="tutGreyTitlePartOne"></span> <span class="grey" data-i18n="tutGreyTitlePartTwo"></span></h2>
+                <p data-i18n="tutGreyText"></p>
+            </div>
+
+            <div class="card">
+                <div class="demo" data-case="grey"></div>
+            </div>
+        </section>
+
+        <section class="page" id="red">
+            <div class="card">
+                <h2><span data-i18n="tutRedTitlePartOne"></span> <span class="red" data-i18n="tutRedTitlePartTwo"></span></h2>
+                <p data-i18n="tutRedText"></p>
+            </div>
+
+            <div class="card">
+                <div class="demo" data-case="red"></div>
+            </div>
+        </section>
+
+        <section class="page stacked" id="settings">
+            <div class="row">
+                <div class="card">
+                    <h2 data-i18n="tutSettingsTitle"></h2>
+                    <p data-i18n="tutSettingsText"></p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="card">
+                    <h2 data-i18n="tutSettingsOneTitle"></h2>
+                    <p data-i18n="tutSettingsOneText"></p>
+                </div>
+
+                <div class="card">
+                    <img id="settingsImgOne" src="" alt="">
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="card">
+                    <img id="settingsImgTwo" src="" alt="">
+                </div>
+
+                <div class="card">
+                    <h2 data-i18n="tutSettingsTwoTitle"></h2>
+                    <p data-i18n="tutSettingsTwoText"></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <nav class="navBar">
+        <button class="navBtn" id="navPrevBtn">
+            <span class="btnInner"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8"/></svg></span>
+        </button>
+        <button class="navBtn" id="navNextBtn">
+            <span class="btnInner"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg></span>
+        </button>
+        <button class="navBtn" id="navFinishBtn">
+            <span class="btnInner"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></span>
+        </button>
+    </nav>
+
+    <template id="demoTemplate">
+        <div class="addressBar"><span class="addressBarText"></span></div>
+        <img alt="">
+    </template>
+</body>
+</html>
