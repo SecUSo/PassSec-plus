@@ -621,75 +621,75 @@
   },
 
   "tutWelcomeTitle": {
-    "message": "Tutorial [1/?]: Allgemeine Informationen"
+    "message": "Tutorial [1/7]: Allgemeine Informationen"
   },
   "tutWelcomeText": {
-    "message": "abcdef\n123456\nzyx"
+    "message": "PassSec+ unterstützt Sie dabei Ihre Passwörter, Zahlungsdaten und andere sensible Daten besser zu schützen.\nBei der Eingabe von solchen Informationen ist es zunächst wichtig, dass die Verbindung zur Webseite selbst gesichert ist (über HTTPS) und die Datenübertragung nach Eingabe der sensiblen Daten gesichert erfolgt (über HTTPS). Außerdem ist es wichtig, dass Sie überprüfen, ob Sie mit dem richtigen Web-Server verbunden sind und die sensiblen Informationen an den richtigen Web-Server (i.d.R. den gleichen Webserver) übertragen werden."
   },
 
   "tutTooltipTitle": {
-    "message": "Tutorial [2/?]: Dialogfenster"
+    "message": "Tutorial [2/7]: Dialogfenster"
   },
   "tutTooltipText": {
-    "message": "abcdef\n123456\nzyx"
+    "message": "Wenn PassSec+ erkennt, dass Eingabefelder auf einer Webseite sind, werden diese auf ihre Sicherheit überprüft und ein Dialogfenster beim Anklicken angezeigt. Je nachdem welches Risiko für das Eingabefeld ermittelt wurde, wird ein Dialogfenster mit geringem, unbekanntem oder hohem Risiko angezeigt. Die unterschiedlichen Arten werden im Folgenden vorgestellt."
   },
 
   "tutGreenTitlePartOne": {
-    "message": "Tutorial [3/?]:"
+    "message": "Tutorial [3/7]:"
   },
   "tutGreenTitlePartTwo": {
     "message": "Dialogfenster bei geringem Risiko"
   },
   "tutGreenText": {
-    "message": "abcdef\n123456\nzyx"
+    "message": "Wird das Eingabefeld grün dargestellt, dann wurde die Domain der aufgerufenen Webseite von den Entwicklern bereits für Sie als niedriges Risiko eingestuft. Diese Liste wurde aus den Alexa Top 100 Webseiten, sowie Webseiten deutscher Banken, die über ein Extended Validation Zertifikat verfügen, zusammengestellt.\nHinweis: Sie können die voreingestellte Liste von den Entwicklern die die vertrauenswürdigen Webseiten enthält in den Einstellungen deaktivieren, wenn Sie diese Funktion nicht nutzen möchten."
   },
 
   "tutBlueTitlePartOne": {
-    "message": "Tutorial [4/?]:"
+    "message": "Tutorial [4/7]:"
   },
   "tutBlueTitlePartTwo": {
     "message": "Dialogfenster bei geringem Risiko"
   },
   "tutBlueText": {
-    "message": "abcdef\n123456\nzyx"
+    "message": "Wird das Eingabefeld blau dargestellt, dann wurde die Domain der aufgerufenen Webseite von Ihnen bereits als niedriges Risiko eingestuft.\nHinweis: Sie können die von Ihnen als vertrauenswürdig eingestufte Liste in den Einstellungen bearbeiten."
   },
 
   "tutGreyTitlePartOne": {
-    "message": "Tutorial [5/?]:"
+    "message": "Tutorial [5/7]:"
   },
   "tutGreyTitlePartTwo": {
     "message": "Dialogfenster bei unbekanntem Risiko"
   },
   "tutGreyText": {
-    "message": "abcdef\n123456\nzyx"
+    "message": "Wenn PassSec+ erkennt, dass Eingabefelder auf einer Webseite sind und die Webseite zwar über eine gesicherte Verbindung vom Server übertragen wurde, aber von Ihnen noch nicht als sicher eingestuft wurde, dann wird der Rahmen in grau dargestellt.  Das Risiko ist hier unbekannt.\nWenn Sie die Domain (auch Wer-Bereich genannt) überprüft haben, dann bestätigen Sie dies durch Klicken des Buttons ‚Angaben geprüft, zur Liste hinzufügen‘."
   },
 
   "tutRedTitlePartOne": {
-    "message": "Tutorial [6/?]:"
+    "message": "Tutorial [6/7]:"
   },
   "tutRedTitlePartTwo": {
     "message": "Dialogfenster bei hohem Risiko"
   },
   "tutRedText": {
-    "message": "abcdef\n123456\nzyx"
+    "message": "Wenn die PassSec+ Extension feststellt, dass zu einer Webseite, die nach sensiblen Daten fragt, ein hohes Risiko für diese besteht, dann versieht die Browser Extension die entsprechenden Eingabefelder mit einem roten Hintergrund und einem Warnsymbol. PassSec+ unterscheidet hierbei zwischen einem unsicheren Aufruf der Webseite (ohne HTTPS), einer Übertragung zu einer anderen Seite und einer unsicheren Übertragung der sensiblen Daten (ohne HTTPS) beim Abschicken des Formulars."
   },
 
   "tutSettingsTitle": {
     "message": "Tutorial [7/7]: Einstellungen"
   },
   "tutSettingsText": {
-    "message": "abcdef"
+    "message": "PassSec+ unterstützt eine Reihe von Einstellungen. Damit diese nach Ihren Bedürfnissen konfiguriert sind, empfehlen wir Ihnen ein Blick in die Einstellungen zu werfen."
   },
   "tutSettingsOneTitle": {
-    "message": "Felder"
+    "message": "Felder und Symbol"
   },
   "tutSettingsOneText": {
-    "message": "abcdef\n123456\nzyx"
+    "message": "Wenn Sie möchten, dass das PassSec+ weitere Eingabefelder neben Passwortfeldern und Zahlungsdaten absichert, dann können Sie dies unter den Einstellungen und dort unter den erweiterten Optionen auswählen.\nAus Sicherheitsgründen wählt PassSec+ zufällig ein Sicherheitssymbole für Sie aus, welches dann in entsprechender Farbe (grau, blau oder grün) neben dem Eingabefeld erscheint."
   },
   "tutSettingsTwoTitle": {
-    "message": "Symbol"
+    "message": "Domains und Timer"
   },
   "tutSettingsTwoText": {
-    "message": "abcdef\n123456\nzyx"
+    "message": "In der Domains Einstellung können Sie die Liste der Entwickler deaktivieren bzw. aktivieren. Als auch die Liste an Domains, die Sie als geringes Risiko eingestuft haben bearbeiten.\nUnter Timer können Sie die Zeit erhöhen bzw. runtersetzen für die PassSec+ das Abschicken der Daten verhindert, um eine sorgfältige Prüfung der Domain zu fördern."
   }
 }
