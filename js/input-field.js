@@ -55,11 +55,11 @@
 
         let userTrustedImageStyle = '' +
             '.passSec-blue, [data-passSec-security-class=passSec-blue] {' +
-            '    background-image: url("' + chrome.runtime.getURL("skin/check/blue/blue_icon" + storage.secureImage + ".png") + '") !important;' +
+            '    background-image: url("' + chrome.runtime.getURL("skin/check/gruen/gr_icon" + storage.secureImage + ".png") + '") !important;' +
             '    background-repeat: no-repeat !important;' +
             '    background-size: contain !important;' +
             '    background-position: right center !important;' +
-            '    border: 2px solid #1a509d !important;' +
+            '    border: 2px solid #4dbc4f !important;' +
             '}\n';
 
         let httpsImageStyle = '' +
