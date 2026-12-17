@@ -5,8 +5,7 @@ if (lang !== "de") lang = "en";
 
 const CASES = {
     grey: { text: "Password", img: `skin/tutorial/${lang}/grey_case_kit.edu_${lang}.png` },
-    green: { text: "E-Mail", img: "" },
-    blue: { text: "IBAN", img: "" },
+    green: { text: "Password", img: "" },
     red: { text: "Password", img: `skin/tutorial/${lang}/red_case_${lang}.png` }
 };
 
@@ -39,6 +38,7 @@ function renderDemos() {
 function fillSettingsImages() {
     document.getElementById("settingsImgOne").src = `skin/tutorial/${lang}/settingsOne_${lang}.png`;
     document.getElementById("settingsImgTwo").src = `skin/tutorial/${lang}/settingsTwo_${lang}.png`;
+    document.getElementById("redCaseImgWithException").src = `skin/tutorial/${lang}/red_case_exception_${lang}.png`;
 }
 
 

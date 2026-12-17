@@ -62,9 +62,6 @@ p {
 .green {
     color: green;
 }
-.blue {
-    color: blue;
-}
 .grey {
     color: grey;
 }
@@ -104,6 +101,7 @@ p {
 
 .row {
     display: flex;
+    justify-content: center;
     gap: 30px;
 }
 
@@ -137,10 +135,6 @@ p {
     border-color: #4dbc4f;
     background-image: url("../skin/check/gruen/gr_icon1.png");
 }
-.demo[data-case="blue"] .addressBar {
-    border-color: #1a509d;
-    background-image: url("../skin/check/blue/blue_icon1.png");
-}
 .demo[data-case="red"] .addressBar {
     background-color: red;
     background-image: url("../skin/yellow_triangle.png");
@@ -152,7 +146,8 @@ p {
     margin-top: 0;
 }
 
-#settings img {
+#settings img,
+#redCaseImgWithException {
     width: 500px;
 }
 
