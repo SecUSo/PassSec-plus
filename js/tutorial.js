@@ -60,23 +60,19 @@ function setTexts() {
 function initNavigation() {
     document.getElementById("navPrevBtn").addEventListener("click", () => {
         const idx = currentIndex();
-        if (idx > 0) {
-           location.hash = pages[idx - 1].id;
-           showPage();
-       }
+        if (idx > 0) location.hash = pages[idx - 1].id;
     });
 
     document.getElementById("navNextBtn").addEventListener("click", () => {
         const idx = currentIndex();
-        if (idx < pages.length - 1) {
-            location.hash = pages[idx + 1].id;
-            showPage();
-        }
+        if (idx < pages.length - 1) location.hash = pages[idx + 1].id;
     });
 
     document.getElementById("navFinishBtn").addEventListener("click", () => {
         chrome.tabs.getCurrent(tab => chrome.tabs.remove(tab.id));
     });
+
+    window.addEventListener("hashchange", showPage);
 }
 
 
@@ -97,13 +93,19 @@ function currentIndex() {
 function showPage() {
     const idx = currentIndex();
     pages.forEach((page, i) => page.hidden = i !== idx);
+
+    document.querySelectorAll(".pageNav a").forEach(link => {
+        if (link.hash === "#" + pages[idx].id) link.classList.add("selected");
+        else link.classList.remove("selected");
+    });
+
     document.getElementById("navPrevBtn").disabled = idx === 0;
     document.getElementById("navNextBtn").disabled = idx === pages.length - 1;
 
     if (idx === pages.length - 1) tutorialCompleted = true;  // todo: later store flag in storage
     document.getElementById("navFinishBtn").disabled = !tutorialCompleted;
 
-    window.scrollTo({ top: 0, left: 0, behaviour: "smooth" });
+    window.scrollTo({ top: 0, left: 0, behavior: "smooth" });
 }
 
 

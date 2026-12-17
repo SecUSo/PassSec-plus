@@ -36,6 +36,55 @@ h1 {
     height: 4rem;
 }
 
+.pageNav {
+    display: flex;
+    gap: 1.25rem;
+    margin-left: auto;
+}
+
+.pageNav a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    width: 3.5rem;
+    height: 3.5rem;
+    border-radius: 50%;
+    color: #1a509d;
+    font-size: 1.6rem;
+    text-decoration: none;
+    opacity: 0.4;
+    transition: opacity 0.2s ease, transform 0.15s ease;
+    box-shadow: 0 0.25rem 1rem rgba(121, 93, 93, 0.383),
+                0 0.1rem 0.5rem rgba(0, 0, 0, 0.4);
+}
+
+.pageNav a:hover {
+    opacity: 0.9;
+    transform: scale(1.05);
+}
+
+.pageNav a.selected {
+    opacity: 1;
+}
+
+.pageNav .angled {
+    transform: rotateZ(25deg);
+}
+
+.pageNav .green-bground {
+    background-color: #003d00;
+    border-color: #003d00;
+}
+.pageNav .grey-bground {
+    background-color: #bfbfbf;
+    border-color: #bfbfbf;
+}
+.pageNav .red-bground {
+    background-color: #a60e0e;
+    border-color: #a60e0e;
+}
+
 
 /* Page styles */
 main {

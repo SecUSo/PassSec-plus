@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <title data-i18n="tutHeaderTitle"></title>
     <link rel="stylesheet" href="css/tutorial.css">
+    <link rel="stylesheet" href="css/all.min.css">
     <script src="js/tutorial.js" defer></script>
 </head>
 <body>
@@ -11,6 +12,15 @@
         <div class="headerWrapper">
             <h1 data-i18n="tutHeaderTitle"></h1>
             <img src="skin/logo64.png" alt="">
+
+            <nav class="pageNav">
+                <a href="#welcome"><i class="fas fa-hand-paper angled"></i></a>
+                <a href="#tooltip"><i class="fas fa-info-circle"></i></a>
+                <a href="#green" class="green-bground"></a>
+                <a href="#grey" class="grey-bground"></a>
+                <a href="#red" class="red-bground"></a>
+                <a href="#settings"><i class="fas fa-cog"></i></a>
+            </nav>
         </div>
     </header>
 
@@ -125,13 +135,13 @@
 
     <nav class="navBar">
         <button class="navBtn" id="navPrevBtn">
-            <span class="btnInner"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8"/></svg></span>
+            <span class="btnInner"><i class="fas fa-chevron-left"></i></span>
         </button>
         <button class="navBtn" id="navNextBtn">
-            <span class="btnInner"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg></span>
+            <span class="btnInner"><i class="fas fa-chevron-right" aria-hidden="true"></i></span>
         </button>
         <button class="navBtn" id="navFinishBtn">
-            <span class="btnInner"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></span>
+            <span class="btnInner"><i class="fas fa-times" aria-hidden="true"></i></span>
         </button>
     </nav>
 
