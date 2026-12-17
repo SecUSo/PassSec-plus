@@ -677,12 +677,12 @@
     "message": "Fields and Symbol"
   },
   "tutSettingsOneText": {
-    "message": "If you want PassSec+ to secure additional input fields in addition to password fields and payment information, you can select this option in the Settings under Advanced Options.\\nFor security reasons, PassSec+ randomly selects a security icon for you, which then appears in the corresponding color (gray or green) next to the input field. Make sure that your personal security icon is always displayed. It helps you determine whether the color coding of the input fields actually comes from PassSec+ and isn't being faked by the website. You can view and change your personal security icon at any time in the settings."
+    "message": "If you want PassSec+ to secure additional input fields in addition to password fields and payment information, you can select this option in the Settings under Advanced Options.\nFor security reasons, PassSec+ randomly selects a security icon for you, which then appears in the corresponding color (gray or green) next to the input field. Make sure that your personal security icon is always displayed. It helps you determine whether the color coding of the input fields actually comes from PassSec+ and isn't being faked by the website. You can view and change your personal security icon at any time in the settings."
   },
   "tutSettingsTwoTitle": {
     "message": "Domains and Timer"
   },
   "tutSettingsTwoText": {
-    "message": "In the Domains settings, you can enable or disable the list of developers. You can also edit the list of domains that you have classified as low risk.\\nUnder Timer, you can increase or decrease the time for which PassSec+ prevents data from being sent, in order to encourage a thorough review of the domain."
+    "message": "In the Domains settings, you can enable or disable the list of developers. You can also edit the list of domains that you have classified as low risk.\nUnder Timer, you can increase or decrease the time for which PassSec+ prevents data from being sent, in order to encourage a thorough review of the domain."
   }
 }
