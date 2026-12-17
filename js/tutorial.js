@@ -4,7 +4,7 @@ let lang = chrome.i18n.getUILanguage().substring(0, 2);
 if (lang !== "de") lang = "en";
 
 const CASES = {
-    grey: { text: "Password", img: `skin/tutorial/${lang}/grey_case_kit.edu_${lang}.png` },
+    grey: { text: "Password", img: `skin/tutorial/${lang}/grey_case_kit-shop.de_${lang}.png` },
     green: { text: "Password", img: "" },
     red: { text: "Password", img: `skin/tutorial/${lang}/red_case_${lang}.png` }
 };
