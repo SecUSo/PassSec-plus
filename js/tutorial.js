@@ -45,11 +45,25 @@ function fillSettingsImages() {
 /**
  * Set the text content of all elements with a data-i18n attribute to the corresponding message.
  * If the message is not found, the key itself will be used as the text content.
+ *
+ * The tag name (fat) in the example message "This is the <fat>domain</fat> of the ..." is used as the CSS class name.
  */
 function setTexts() {
     document.querySelectorAll("[data-i18n]").forEach(el => {
         const key = el.dataset.i18n;
-        el.textContent = chrome.i18n.getMessage(key) || key;  // todo: change later to browser.
+        const msg = chrome.i18n.getMessage(key) || key;  // todo: change later to browser.
+
+        const parts = msg.split(/<(\w+)>(.*?)<\/\1>/);
+        el.replaceChildren();
+        for (let i = 0; i < parts.length; i += 3) {
+            el.append(parts[i]);
+            if (i + 1 < parts.length) {
+                const span = document.createElement("span");
+                span.className = parts[i + 1];
+                span.textContent = parts[i + 2];
+                el.append(span);
+            }
+        }
     });
 }
 
