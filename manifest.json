@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "PassSec+",
-  "version": "3.4.2",
+  "version": "3.5.0",
   "author": "SECUSO",
   "homepage_url": "https://www.secuso.org/passsec",
   "description": "__MSG_addOnDescription__",
@@ -73,7 +73,9 @@
     "gecko": {
       "id": "firefoxpasswordwarningextension@tu-darmstadt.de",
       "data_collection_permissions": {
-        "required": ["none"]
+        "required": [
+          "none"
+        ]
       }
     }
   }
