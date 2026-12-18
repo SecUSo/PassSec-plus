@@ -1,44 +1,74 @@
 const PassSec = {
-    //
-    domain: null,
-    //
-    elementSecurityStates: new WeakMap(),
-    //
-    httpsAvailable: null,
-    // the location href of the website on which the extension works atm
-    location: null,
-    //
+    isDebug: true,
+    extVersion: null,
     publicSuffixList: null,
-    //
-    target: null,
-    //
-    tooltip: null,
-    //
-    websiteProtocol: null,
+    locationObj: null,
+    locationDomain: null,
+    locationDomainTrustLevel: null,
+    nodeSecurityState: new Map(),
+
+    // randomized variables to minimize attackers information
+    imageIndex: Math.floor(Math.random() * 10) + 1,
+    greenCSSAttribute: "PassSec-" + crypto.randomUUID(),
+    orangeCSSAttribute: "PassSec-" + crypto.randomUUID(),
+    greyCSSAttribute: "PassSec-" + crypto.randomUUID(),
+    redCSSAttribute: "PassSec-" + crypto.randomUUID(),
 
     /**
-     *
-     * @param address
-     * @returns {boolean}
+     * Initialize the global PassSec object.
      */
-    isIP(address) {
-        const ipWithProtocol = /^http[s]?:\/\/((25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9][0-9]|[0-9])\.){3}(25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9][0-9]|[0-9])/;
-        const ipWithoutProtocol = /^((25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9][0-9]|[0-9])\.){3}(25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9][0-9]|[0-9])/;
-        return ipWithProtocol.test(address) || ipWithoutProtocol.test(address);
+    init: async function() {
+        this.extVersion = browser.runtime.getManifest().version;
+        this.locationObj = new URL(window.location.href);
+
+        const tldData = await browser.runtime.sendMessage({ action: "TLD" });
+        this.publicSuffixList.parse(tldData, punycode.toASCII);
+
+        this.locationDomain = this.extractDomain(this.locationObj.hostname);
     },
 
     /**
-     *
-     * @param hostname
-     * @returns {string|*}
+     * Extract the domain from a given hostname using the public suffix list.
+     * @returns {string|*} - The extracted domain or the original hostname if no domain is found.
      */
-    extractDomain(hostname) {
-        if (this.isIP(hostname)) return hostname;
-        const psl = this.publicSuffixList.getDomain(hostname);
-        return psl !== "" ? psl : hostname;
+    extractDomain: function(hostname) {
+        const domain = this.publicSuffixList.getDomain(hostname);
+        return domain ? domain : hostname;
     },
 
-    info() {
-        console.log(`current PassSec variables: domian: ${this.domain}, location: ${this.location}, protocoll: ${this.websiteProtocol}, httpsAvailable: ${this.httpsAvailable}`);
+    /**
+     * Log debug messages to the console if debugging is enabled.
+     */
+    debug: function(...args) {
+        if (this.isDebug) console.log("%c[PassSec Debug]", "color: #00ff00; font-weight: bold;", ...args);
+    },
+
+    /**
+     * Inject the extension's custom CSS code through the background script into the page.
+     *
+     * It uses the 'scripting.insertCSS' api of the browser, since simple <style> tags are easily manipulatable.
+     */
+    injectCustomCSS: async function() {
+        await browser.runtime.sendMessage({
+            action: "injectCustomCSS",
+            imageIndex: this.imageIndex,
+            cssAttributes: [this.greenCSSAttribute, this.orangeCSSAttribute, this.greyCSSAttribute, this.redCSSAttribute]
+        });
+    },
+
+    /**
+     * Determine and cache this page's domain trust level.
+     */
+    determineLocationDomainTrustLevel: function(storage) {
+        if (this.locationDomainTrustLevel === null) {
+            this.locationDomainTrustLevel = SecurityStatus.determineDomainTrustLevel(
+                this.locationDomain,
+                storage.devTrustedDomainsActivated,
+                storage.devTrustedDomainsList,
+                storage.userTrustedDomainsList
+            );
+        }
+
+        return this.locationDomainTrustLevel;
     }
 }
