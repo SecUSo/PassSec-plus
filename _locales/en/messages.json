@@ -612,5 +612,81 @@
   "inputDelayTextPassword": {
     "message": "The password entry has been disabled so that you can consider how to continue.",
     "description": "Tooltip summary"
+  },
+
+
+
+  "tutHeaderTitle": {
+    "message": "PassSec+"
+  },
+
+  "tutWelcomeTitle": {
+    "message": "Tutorial [1/7]: Preliminary information"
+  },
+  "tutWelcomeText": {
+    "message": "When entering passwords, payment information, and other sensitive data, you must first verify that the connection to the website is secure (HTTPS) and that the data is transmitted securely (via HTTPS) to the same domain. You must also verify that the website where you are entering this data is trustworthy. PassSec+ helps you do this."
+  },
+
+  "tutDomainTitle": {
+    "message": "Tutorial [2/7]: Domain of the URL"
+  },
+  "tutDomainText": {
+    "message": "The dialog window only shows the domain, since the domain of the URL is the most critical part for identifying potential phishing attempts. The domain of the URL is the area right before the <fat>third slash</fat> separated <fat>by a dot</fat>.\nTo illustrate this, the <domain>domain</domain> of the URLs shown below, is emphasized accordingly:"
+  },
+  "tutDomainExampleOne": {
+    "message": "https://www.web.<domain>knownpage.com</domain>/dshfgfgdf"
+  },
+  "tutDomainExampleTwo": {
+    "message": "https://<domain>example.com</domain>/shfgsdsa/safd"
+  },
+
+  "tutTooltipTitle": {
+    "message": "Tutorial [3/7]: Dialog windows"
+  },
+  "tutTooltipText": {
+    "message": "When PassSec+ detects input fields on a web page, it checks them for security risks and displays a dialog box when you click on them. Depending on the risk level determined for the input field, a dialog box indicating low, unknown, or high risk will appear. The different types are described in the next few pages."
+  },
+
+  "tutGreenTitle": {
+    "message": "Tutorial [4/7]: <green>Low risk dialog window</green>"
+  },
+  "tutGreenText": {
+    "message": "If the input field is displayed in green, it means the developers have already classified the domain of the website you are visiting as low-risk. This list was compiled from the Alexa Top 100 websites, as well as websites of German banks that have an Extended Validation certificate.\nNote: You can disable the default list of trusted websites provided by the developers in the settings if you do not want to use this feature."
+  },
+  "tutGreenTextTwo": {
+    "message": "If you have already classified the domain of the website you are visiting as low risk, the input field will also be displayed in green in this case.\nNote: You can edit the list of sites you have marked as trusted in the settings."
+  },
+
+  "tutGreyTitle": {
+    "message": "Tutorial [5/7]: <grey>Unknown risk dialog window</grey>"
+  },
+  "tutGreyText": {
+    "message": "If the input field appears grayed out, the risk could not be determined automatically, and your input is required. When you click the input field, a dialog box will appear to help you assess the risk. The input field will be disabled for three seconds to give you enough time to review the information. If you trust the displayed domain, you can add it to your list of trusted domains by clicking the ”Information checked, add to list” button. On future visits, the site will then automatically be classified as low risk."
+  },
+
+  "tutRedTitle": {
+    "message": "Tutorial [6/7]: <red>High risk dialog window</red>"
+  },
+  "tutRedText": {
+    "message": "If the input field is displayed in red, the risk has been classified as high. This occurs when the connection to the website is not secure (no HTTPS), the data is not transmitted securely (via HTTPS), or the data is sent to a different domain. For security reasons, the input field is disabled. When you click on the input field, a dialog box appears that informs you about the problem and, if applicable, suggests ways to resolve it. If you are certain that the risk rating is incorrect, you can add an exception."
+  },
+
+  "tutSettingsTitle": {
+    "message": "Tutorial [7/7]: Settings"
+  },
+  "tutSettingsText": {
+    "message": "PassSec+ supports a variety of settings. To ensure they are configured to meet your needs, we recommend that you take a look at the settings."
+  },
+  "tutSettingsOneTitle": {
+    "message": "Fields and Symbol"
+  },
+  "tutSettingsOneText": {
+    "message": "If you want PassSec+ to secure additional input fields in addition to password fields and payment information, you can select this option in the Settings under Advanced Options.\nFor security reasons, PassSec+ randomly selects a security icon for you, which then appears in the corresponding color (gray or green) next to the input field. Make sure that your personal security icon is always displayed. It helps you determine whether the color coding of the input fields actually comes from PassSec+ and isn't being faked by the website. You can view and change your personal security icon at any time in the settings."
+  },
+  "tutSettingsTwoTitle": {
+    "message": "Domains and Timer"
+  },
+  "tutSettingsTwoText": {
+    "message": "In the Domains settings, you can enable or disable the list of developers. You can also edit the list of domains that you have classified as low risk.\nUnder Timer, you can increase or decrease the time for which PassSec+ prevents data from being sent, in order to encourage a thorough review of the domain."
   }
 }

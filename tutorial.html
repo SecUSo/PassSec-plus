@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title data-i18n="tutHeaderTitle"></title>
+    <link rel="stylesheet" href="css/tutorial.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <script src="js/tutorial.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="headerWrapper">
+            <h1 data-i18n="tutHeaderTitle"></h1>
+            <img src="skin/logo64.png" alt="">
+
+            <nav class="pageNav">
+                <a href="#welcome"><i class="fas fa-hand-paper angled"></i></a>
+                <a href="#domain"><i class="fas fa-info-circle"></i></a>
+                <a href="#tooltip"><i class="fas fa-info-circle"></i></a>
+                <a href="#green" class="green-bground"></a>
+                <a href="#grey" class="grey-bground"></a>
+                <a href="#red" class="red-bground"></a>
+                <a href="#settings"><i class="fas fa-cog"></i></a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page" id="welcome">
+            <div class="card">
+                <h2 data-i18n="tutWelcomeTitle"></h2>
+                <p data-i18n="tutWelcomeText"></p>
+            </div>
+        </section>
+
+        <section class="page" id="domain">
+            <div class="card">
+                <h2 data-i18n="tutDomainTitle"></h2>
+                <p data-i18n="tutDomainText"></p>
+                <p class="link" data-i18n="tutDomainExampleOne"></p>
+                <p class="link" data-i18n="tutDomainExampleTwo"></p>
+            </div>
+        </section>
+
+        <section class="page" id="tooltip">
+            <div class="card">
+                <h2 data-i18n="tutTooltipTitle"></h2>
+                <p data-i18n="tutTooltipText"></p>
+            </div>
+
+            <div class="card">
+                <div class="demo" data-case="grey"></div>
+            </div>
+        </section>
+
+        <section class="page stacked" id="green">
+            <div class="row">
+                <div class="card">
+                    <h2 data-i18n="tutGreenTitle"></h2>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="card">
+                    <p data-i18n="tutGreenText"></p>
+                </div>
+
+                <div class="card">
+                    <div class="demo" data-case="green"></div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="card">
+                    <p data-i18n="tutGreenTextTwo"></p>
+                </div>
+
+                <div class="card">
+                    <div class="demo" data-case="green"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="page" id="grey">
+            <div class="card">
+                <h2 data-i18n="tutGreyTitle"></h2>
+                <p data-i18n="tutGreyText"></p>
+            </div>
+
+            <div class="card">
+                <div class="demo" data-case="grey"></div>
+            </div>
+        </section>
+
+        <section class="page stacked" id="red">
+            <div class="row">
+                <div class="card">
+                    <h2 data-i18n="tutRedTitle"></h2>
+                    <p data-i18n="tutRedText"></p>
+                </div>
+
+                <div class="card">
+                    <div class="demo" data-case="red"></div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="card">
+                    <img id="redCaseImgWithException" src="" alt="">
+                </div>
+            </div>
+        </section>
+
+        <section class="page stacked" id="settings">
+            <div class="row">
+                <div class="card">
+                    <h2 data-i18n="tutSettingsTitle"></h2>
+                    <p data-i18n="tutSettingsText"></p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="card">
+                    <h2 data-i18n="tutSettingsOneTitle"></h2>
+                    <p data-i18n="tutSettingsOneText"></p>
+                </div>
+
+                <div class="card">
+                    <img id="settingsImgOne" src="" alt="">
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="card">
+                    <img id="settingsImgTwo" src="" alt="">
+                </div>
+
+                <div class="card">
+                    <h2 data-i18n="tutSettingsTwoTitle"></h2>
+                    <p data-i18n="tutSettingsTwoText"></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <nav class="navBar">
+        <button class="navBtn" id="navPrevBtn">
+            <span class="btnInner"><i class="fas fa-chevron-left"></i></span>
+        </button>
+        <button class="navBtn" id="navNextBtn">
+            <span class="btnInner"><i class="fas fa-chevron-right" aria-hidden="true"></i></span>
+        </button>
+        <button class="navBtn" id="navFinishBtn">
+            <span class="btnInner"><i class="fas fa-times" aria-hidden="true"></i></span>
+        </button>
+    </nav>
+
+    <template id="demoTemplate">
+        <div class="addressBar"><span class="addressBarText"></span></div>
+        <img alt="">
+    </template>
+</body>
+</html>

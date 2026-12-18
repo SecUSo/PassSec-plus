@@ -612,5 +612,81 @@
   "inputDelayTextPassword": {
     "message": "Das Passwortfeld wurde deaktiviert, damit Sie in Ruhe überlegen können, wie Sie fortfahren möchten.",
     "description": "Tooltip summary"
+  },
+
+
+
+  "tutHeaderTitle": {
+    "message": "PassSec+"
+  },
+
+  "tutWelcomeTitle": {
+    "message": "Tutorial [1/7]: Allgemeine Informationen"
+  },
+  "tutWelcomeText": {
+    "message": "Bei der Eingabe von Passwörtern, Zahlungsdaten und anderen sensiblen Daten muss zunächst geprüft werden, ob die Verbindung zur Webseite sicher ist (HTTPS) und die Daten sicher (über HTTPS) an dieselbe Domain übertragen werden. Außerdem muss geprüft werden, ob die Webseite, auf der diese Daten eingegeben werden, vertrauenswürdig ist. PassSec+ unterstützt Sie dabei."
+  },
+
+  "tutDomainTitle": {
+    "message": "Tutorial [2/7]: Domain der URL"
+  },
+  "tutDomainText": {
+    "message": "Das Dialogfenster zeigt ausschließlich die Information zur Domain der URL an, da die Domain der wichtigste Teil der URL für die Erkennung möglicher Phishing‑Versuche ist. Die Domain einer URL ist der Bereich unmittelbar vor dem <fat>dritten Schrägstrich</fat>, getrennt <fat>durch einen Punkt</fat>.\nZur Veranschaulichung ist die <domain>Domain</domain> der unten gezeigten URL entsprechend hervorgehoben:"
+  },
+  "tutDomainExampleOne": {
+    "message": "https://www.web.<domain>knownpage.com</domain>/dshfgfgdf"
+  },
+  "tutDomainExampleTwo": {
+    "message": "https://<domain>example.com</domain>/shfgsdsa/safd"
+  },
+
+  "tutTooltipTitle": {
+    "message": "Tutorial [3/7]: Dialogfenster"
+  },
+  "tutTooltipText": {
+    "message": "Wenn PassSec+ erkennt, dass Eingabefelder auf einer Webseite sind, werden diese auf ihre Sicherheit überprüft und ein Dialogfenster beim Anklicken angezeigt. Je nachdem welches Risiko für das Eingabefeld ermittelt wurde, wird ein Dialogfenster mit geringem, unbekanntem oder hohem Risiko angezeigt. Die unterschiedlichen Arten werden im Folgenden vorgestellt."
+  },
+
+  "tutGreenTitle": {
+    "message": "Tutorial [4/7]: <green>Dialogfenster bei geringem Risiko</green>"
+  },
+  "tutGreenText": {
+    "message": "Wird das Eingabefeld grün dargestellt, dann wurde die Domain der aufgerufenen Webseite von den Entwicklern bereits für Sie als niedriges Risiko eingestuft. Diese Liste wurde aus den Alexa Top 100 Webseiten, sowie Webseiten deutscher Banken, die über ein Extended Validation Zertifikat verfügen, zusammengestellt.\nHinweis: Sie können die voreingestellte Liste von den Entwicklern die die vertrauenswürdigen Webseiten enthält in den Einstellungen deaktivieren, wenn Sie diese Funktion nicht nutzen möchten."
+  },
+  "tutGreenTextTwo": {
+    "message": "Wurde die Domain der aufgerufenen Webseite von Ihnen bereits als niedriges Risiko eingestuft, dann wird das Eingabefeld auch in diesem Fall grün dargestellt.\nHinweis: Sie können die von Ihnen als vertrauenswürdig eingestufte Liste in den Einstellungen bearbeiten."
+  },
+
+  "tutGreyTitle": {
+    "message": "Tutorial [5/7]: <grey>Dialogfenster bei unbekanntem Risiko</grey>"
+  },
+  "tutGreyText": {
+    "message": "Wird das Eingabefeld grau dargestellt, konnte das Risiko nicht automatisch ermittelt werden und Ihre Mitwirkung ist erforderlich. Beim Klick auf das Eingabefeld erscheint ein Dialog, der Sie bei der Einschätzung des Risikos unterstützt. Die Eingabe wird für drei Sekunden deaktiviert, um Ihnen ausreichend Zeit für die Prüfung zu geben. Wenn Sie der angezeigten Domain vertrauen, können Sie diese über die Schaltfläche „Angaben geprüft, zu Liste hinzufügen” in Ihre Liste vertrauenswürdiger Domains aufnehmen. Bei zukünftigen Besuchen wird der Fall dann automatisch als geringes Risiko eingestuft."
+  },
+
+  "tutRedTitle": {
+    "message": "Tutorial [6/7]: <red>Dialogfenster bei hohem Risiko</red>"
+  },
+  "tutRedText": {
+    "message": "Wird das Eingabefeld rot dargestellt, wurde das Risiko als hoch eingestuft. Dies ist der Fall, wenn die Verbindung zur Webseite nicht sicher ist (kein HTTPS), die Daten nicht sicher (über HTTPS) übertragen werden oder die Daten an eine andere Domain gesendet werden. Aus Sicherheitsgründen wird die Eingabe deaktiviert. Beim Klick auf das Eingabefeld erscheint ein Dialog, der Sie über das vorliegende Problem informiert und Ihnen gegebenenfalls Möglichkeiten zur Behebung aufzeigt. Wenn Sie sich sicher sind, dass eine fehlerhafte Risikoeinstufung vorliegt, können Sie eine Ausnahme hinzufügen."
+  },
+
+  "tutSettingsTitle": {
+    "message": "Tutorial [7/7]: Einstellungen"
+  },
+  "tutSettingsText": {
+    "message": "PassSec+ unterstützt eine Reihe von Einstellungen. Damit diese nach Ihren Bedürfnissen konfiguriert sind, empfehlen wir Ihnen ein Blick in die Einstellungen zu werfen."
+  },
+  "tutSettingsOneTitle": {
+    "message": "Felder und Symbol"
+  },
+  "tutSettingsOneText": {
+    "message": "Wenn Sie möchten, dass das PassSec+ weitere Eingabefelder neben Passwortfeldern und Zahlungsdaten absichert, dann können Sie dies unter den Einstellungen und dort unter den erweiterten Optionen auswählen.\nAus Sicherheitsgründen wählt PassSec+ zufällig ein Sicherheitssymbole für Sie aus, welches dann in entsprechender Farbe (grau oder grün) neben dem Eingabefeld erscheint. Achten Sie darauf, dass stets Ihr persönliches Sicherheitssymbol angezeigt wird. Es hilft Ihnen zu erkennen, ob die farbliche Kennzeichnung der Eingabefelder tatsächlich von PassSec+ stammt und nicht von der Webseite vorgetäuscht wird. Ihr persönliches Sicherheitssymbol können Sie jederzeit in den Einstellungen einsehen und ändern."
+  },
+  "tutSettingsTwoTitle": {
+    "message": "Domains und Timer"
+  },
+  "tutSettingsTwoText": {
+    "message": "In der Domains Einstellung können Sie die Liste der Entwickler deaktivieren bzw. aktivieren. Als auch die Liste an Domains, die Sie als geringes Risiko eingestuft haben bearbeiten.\nUnter Timer können Sie die Zeit erhöhen bzw. runtersetzen für die PassSec+ das Abschicken der Daten verhindert, um eine sorgfältige Prüfung der Domain zu fördern."
   }
 }

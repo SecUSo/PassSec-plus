@@ -44,7 +44,8 @@
       "css": [
         "css/jquery.qtip.min.css",
         "css/jquery-confirm.min.css",
-        "css/tooltip.css"
+        "css/tooltip.css",
+        "css/all.min.css"
       ],
       "js": [
         "js/jquery-3.4.1.min.js",

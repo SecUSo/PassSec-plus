@@ -582,12 +582,19 @@ chrome.runtime.onInstalled.addListener(function (details) {
         contexts: ["action"],
         title: chrome.i18n.getMessage("options") + " (PassSec+)"
     });
+    chrome.contextMenus.create({
+        id: "tutorial",
+        contexts: ["action"],
+        title: "Tutorial (PassSec+)"
+    });
 
     // add listener for context menu and check for id
     chrome.contextMenus.onClicked.addListener(function (info, tab) {
         const { menuItemId } = info
         if (menuItemId === 'options') {
             chrome.runtime.openOptionsPage();
+        } else if (menuItemId === 'tutorial') {
+            chrome.tabs.create({ url: chrome.runtime.getURL("tutorial.html") });
         }
 
     });
